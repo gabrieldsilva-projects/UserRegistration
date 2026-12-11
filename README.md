@@ -18,6 +18,7 @@ UserRegistration/
 ├── README.md
 ├── Banco.md -> Estrutura do Banco
 ├── src/
+│   └── pages/
 ├── assets/
 │   └── img/
 ├── config/
