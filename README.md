@@ -1,2 +1,36 @@
-# UserRegistration
+# UserRegistration 
+
+## 📋 Sobre o Projeto
+
+Este projeto permite realizar o cadastro e gerenciamento de usuários. Com o foco da prática de conhecimentos front-end e back-end.
+
+## 🚀 Tecnologias
+
+- HTML
+- CSS
+- Java
+- SQL (Mysql)
+
+## 🗂️ Estrutura do projeto
+
+```text
+UserRegistration/
+├── README.md
+├── Banco.md -> Estrutura do Banco
+├── src/
+├── assets/
+│   └── img/
+├── config/
+├── database/
+└── Index.html/
+```
+
+## 📝 Licença
+
+Este projeto pode ser distribuído sob uma licença, como a [MIT](https://opensource.org/licenses/MIT). Adicione o arquivo `LICENSE` ao repositório.
+
+
+## 👤 Autor
+
+Desenvolvido por **Gabriel**.
 
