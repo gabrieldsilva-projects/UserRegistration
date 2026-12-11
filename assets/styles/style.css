@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+header .logo h1 {
+    font-size: 25px;
+}
+
+header .logo h1 span {
+    color: #361cc7;
+}
+
+.registration-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+
+.registration-form .form {
+    padding: 20px;
+    border-radius: 5px;
+    margin: 20px auto;
+    background-color: #ffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+}
+
+.registration-form .form h2{
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.registration-form .form label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.registration-form .form input {
+    padding: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.registration-form .form button {
+    padding: 10px;
+    background-color: #361cc7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.registration-form .form button:hover {
+    background-color: #2a1499;
+}
