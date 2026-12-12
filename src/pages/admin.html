@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../../assets/img/favicon.ico" type="image/x-icon">
+    <title>User Registration</title>
+    <link rel="stylesheet" href="../../assets/styles/style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h1>User<span>Registration.</span></h1>
+        </div>
+    </header>
+
+    <section class="admin">
+        <h2>Admin Panel</h2>
+        <p>Welcome, Admin!</p>
+
+        <div class="registration-users">
+            <h2>Select an Option</h2>
+            <div class="option">
+                <button class="btn active" id="registerUserBtn">Register User</button>
+                <button class="btn" id="viewUsersBtn">View Users</button>
+            </div>
+
+            <div class="form-register">
+                <form id="registerUserForm" action="../../src/controllers/register_user.php" method="POST"
+                    style="display: none;">
+                    <h3>Register User</h3>
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+
+                    <label for="departament">Departament:</label>
+                    <input type="text" id="departament" name="departament" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+
+                    <button type="submit">Register</button>
+                </form>
+            </div>
+
+            <div class="view-Users">
+                <div class="search-user">
+                    <input type="text" id="searchInput" placeholder="Search by username">
+                    <button id="searchBtn">Search</button>
+                </div>
+
+                <div class="user-list">
+                    <table id="usersTable">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Departament</th>
+                                <th>Email</th>
+                            </tr>
+                        </thead>
+                        <tbody id="usersTableBody">
+                            <!-- Example user row -->
+                            <tr>
+                                <td>John Doe</td>
+                                <td>IT</td>
+                                <td>john.doe@example.com</td>
+                            </tr>
+                            <!-- User rows will be dynamically added here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

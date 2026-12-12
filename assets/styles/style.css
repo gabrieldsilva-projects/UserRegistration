@@ -70,3 +70,163 @@ header .logo h1 span {
 .registration-form .form button:hover {
     background-color: #2a1499;
 }
+
+/* Page Admin */ 
+
+section.admin {
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    
+}
+
+.admin h2 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+.admin p {
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.admin .option {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.admin .option button {
+    padding: 10px 20px;
+    background-color: #361cc7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.admin .option button.active {
+    background-color: transparent;
+    border: 2px solid #361cc7;
+    color: #361cc7;
+}
+
+.admin .registration-users {
+    padding: 20px;
+    border-radius: 5px;
+    margin: 20px auto;
+    background-color: #ffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+}
+
+.admin .form-register {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin #registerUserForm {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin .form-register #registerUserForm h3 {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.admin .form-register #registerUserForm label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.admin .form-register #registerUserForm input {
+    padding: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.admin .form-register #registerUserForm button {
+    padding: 10px;
+    background-color: #361cc7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.admin .form-register #registerUserForm button:hover {
+    background-color: #2a1499;
+}
+
+/* View Users */
+
+.view-Users {
+    margin-top: 20px;
+    width: 100%;
+}
+
+
+
+.view-Users .search-user {
+    display: flex;
+    margin-bottom: 15px;
+    gap: 10px;
+}
+
+.view-Users .search-user input {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 70%;
+
+}
+
+.view-Users .search-user button {
+    padding: 5px 10px;
+    background-color: #361cc7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.view-Users .search-user button:hover {
+    background-color: #2a1499;
+}
+
+.view-Users .user-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.view-Users .user-list table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.view-Users .user-list th, .view-Users .user-list td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    text-align: left;
+}
+
+.view-Users .user-list th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.view-Users .user-list tr:hover {
+    background-color: #f9f9f9;
+}
