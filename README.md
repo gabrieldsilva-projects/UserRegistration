@@ -17,13 +17,18 @@ Este projeto permite realizar o cadastro e gerenciamento de usuários. Com o foc
 UserRegistration/
 ├── README.md
 ├── Banco.md -> Estrutura do Banco
+├── styles/
+├── script/
 ├── src/
 │   └── pages/
 │       └── admin.html
 │       └── user.html
 ├── assets/
 │   └── img/
-├── config/
+├── backend/
+│   └── src/
+│       └── main/
+│           └── java/
 ├── database/
 └── index.html/
 ```
