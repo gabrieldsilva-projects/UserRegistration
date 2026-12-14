@@ -19,6 +19,8 @@ UserRegistration/
 ├── Banco.md -> Estrutura do Banco
 ├── src/
 │   └── pages/
+│       └── admin.html
+│       └── user.html
 ├── assets/
 │   └── img/
 ├── config/
