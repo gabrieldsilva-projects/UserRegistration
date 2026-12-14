@@ -25,7 +25,7 @@ UserRegistration/
 │   └── img/
 ├── config/
 ├── database/
-└── Index.html/
+└── index.html/
 ```
 
 ## 📝 Licença
