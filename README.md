@@ -26,11 +26,19 @@ UserRegistration/
 ├── assets/
 │   └── img/
 ├── backend/
+│   └── pom.xml
 │   └── src/
 │       └── main/
 │           └── java/
+│               └── com/
+│                   └── userregistration/
+                         ├── config/
+                         ├── model/
+                         ├── dao/
+                         ├── controller/
+                         └── Main.java
 ├── database/
-└── index.html/
+└── index.html
 ```
 
 ## 📝 Licença
