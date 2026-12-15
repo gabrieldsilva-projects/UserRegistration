@@ -9,5 +9,6 @@
 | setor | ``Varchar(100)`` | Departamento ou setor do usuário | 
 | email | ``Varchar(100) Unique`` | E-mail único utilizado para identificação | 
 | senha | ``Varchar(100)`` | Senha armazenada do usuário
+| data_create | ``TIMESTAMP DEFAULT CURRENT_TIMESTAMP`` | data de criação do usuário | 
 
 > Todos os campos serão not null
