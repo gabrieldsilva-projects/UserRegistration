@@ -32,11 +32,11 @@ UserRegistration/
 │           └── java/
 │               └── com/
 │                   └── userregistration/
-                         ├── config/
-                         ├── model/
-                         ├── dao/
-                         ├── controller/
-                         └── Main.java
+│                       ├── config/
+│                       ├── model/
+│                       ├── dao/
+│                       ├── controller/
+│                       └── Main.java
 ├── database/
 └── index.html
 ```
