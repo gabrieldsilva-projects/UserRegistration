@@ -24,7 +24,6 @@ O projeto reúne uma interface web inicial e uma camada Java preparada para cone
 - Integração entre as páginas HTML e o back-end Java.
 - Validação e autenticação de credenciais.
 - Cadastro, consulta, edição e exclusão de usuários.
-- Pesquisa dinâmica de usuários.
 - Criação automática do banco e das tabelas.
 
 ## 🚀 Tecnologias utilizadas
