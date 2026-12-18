@@ -92,7 +92,7 @@ Depois, crie a tabela conforme definida em [Banco.md](Banco.md):
 
 ```sql
 CREATE TABLE Usuarios (
-    IdUser INT PRIMARY KEY AUTO_INCREMENT,
+    idUser INT PRIMARY KEY AUTO_INCREMENT,
     nome VARCHAR(255) NOT NULL,
     departamet VARCHAR(100) NOT NULL,
     email VARCHAR(100) NOT NULL UNIQUE,
