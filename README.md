@@ -59,6 +59,10 @@ UserRegistration/
     │           └── com/
     │               └── userregistration/
     │                   ├── Main.java
+    │                   └── model/
+    │                   │     └── User.java
+    │                   └── dao/
+    │                   │     └── UserDAO.java
     │                   └── config/
     │                       └── DatabaseConnection.java
     └── target/
@@ -90,7 +94,7 @@ Depois, crie a tabela conforme definida em [Banco.md](Banco.md):
 CREATE TABLE Usuarios (
     IdUser INT PRIMARY KEY AUTO_INCREMENT,
     nome VARCHAR(255) NOT NULL,
-    setor VARCHAR(100) NOT NULL,
+    departamet VARCHAR(100) NOT NULL,
     email VARCHAR(100) NOT NULL UNIQUE,
     senha VARCHAR(100) NOT NULL,
     data_create TIMESTAMP DEFAULT CURRENT_TIMESTAMP
